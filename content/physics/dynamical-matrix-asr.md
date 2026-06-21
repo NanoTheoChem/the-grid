@@ -21,7 +21,9 @@ the few-cm$^{-1}$ level and must be re-imposed (phonopy's `FC_SYMMETRY` / sum-ru
 
 For polar crystals the matrix is non-analytic at $\Gamma$: the long-range dipole field splits LO
 from TO modes, restored by the non-analytic correction built from Born effective charges and the
-electronic dielectric tensor. Skipping it gives a spurious degeneracy at $\Gamma$.
+electronic dielectric tensor — supplied by [[methods/dfpt-linear-response|DFPT linear response]] or,
+equivalently, the [[physics/berry-phase-polarization|Berry-phase modern theory of polarization]].
+Skipping it gives a spurious degeneracy at $\Gamma$.
 
 > [!abstract] Prerequisites
 > Harmonic approximation · [[mathematics/crystal-symmetry-groups|crystal symmetry]]

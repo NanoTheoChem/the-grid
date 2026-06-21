@@ -91,7 +91,7 @@ D^\mathrm{NA}_{\kappa\alpha,\kappa'\beta}(\mathbf q\to 0) =
 $$
 which is precisely the correction the [[physics/dynamical-matrix-asr|dynamical matrix & ASR]] note
 invokes for polar crystals. DFPT is the natural source of $Z^*$ and $\varepsilon^\infty$ — though
-note the modern-theory-of-polarization (Berry-phase) route reaches $Z^*$ from the other side, as the
+note the [[physics/berry-phase-polarization|modern-theory-of-polarization (Berry-phase) route]] reaches $Z^*$ from the other side, as the
 polarization derivative.
 
 ## Sum rules on $Z^*$
@@ -113,7 +113,7 @@ non-analytic term and shifts LO frequencies.
 > [!abstract] Prerequisites
 > Kohn–Sham DFT · Rayleigh–Schrödinger perturbation theory · [[physics/dynamical-matrix-asr|the dynamical matrix & ASR]]
 
-**Builds toward:** [[methods/phonons-finite-displacement|finite-displacement phonons]] (sibling) · electron–phonon coupling (forthcoming)
+**Builds toward:** [[methods/phonons-finite-displacement|finite-displacement phonons]] (sibling) · [[physics/electron-phonon-coupling|electron–phonon coupling]]
 
 > [!cite] Key references
 > - **DFPT foundations** — S. Baroni, P. Giannozzi & A. Testa, *PRL* **58**, 1861 (1987); review: S. Baroni, S. de Gironcoli, A. Dal Corso & P. Giannozzi, *Rev. Mod. Phys.* **73**, 515 (2001).

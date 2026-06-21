@@ -66,7 +66,7 @@ references on a few configurations is the only honest check.
 > [!abstract] Prerequisites
 > [[methods/machine-learned-potentials|machine-learned potentials]] · [[methods/phonons-finite-displacement|finite-displacement phonons]] · [[methods/density-driven-error|density-driven error (DC-DFT)]]
 
-**Builds toward:** anharmonic phonons & SSCHA (forthcoming) · [[methods/imaginary-modes|imaginary modes: artifact vs. instability]]
+**Builds toward:** [[physics/anharmonic-phonons-sscha|anharmonic phonons & SSCHA]] · [[methods/imaginary-modes|imaginary modes: artifact vs. instability]]
 
 > [!cite] Key references
 > - **MLIP phonon workflows** — A. Togo & I. Tanaka, *Scr. Mater.* **108**, 1 (2015) (phonopy); J. George, G. Hautier, A. P. Bartók, G. Csányi & V. L. Deringer, *J. Chem. Phys.* **153**, 044104 (2020).

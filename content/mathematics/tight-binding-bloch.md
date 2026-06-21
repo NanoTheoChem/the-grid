@@ -129,7 +129,7 @@ finite-displacement phonon workflow read as variations on one theme.
 > [!abstract] Prerequisites
 > Linear algebra of periodic (lattice-translation–invariant) Hamiltonians · Fourier series on a Bravais lattice · generalized Hermitian eigenproblems
 
-**Builds toward:** [[mathematics/wannier-functions|maximally-localized Wannier functions]] · [[physics/dynamical-matrix-asr|the dynamical matrix]] · Berry phase / modern theory of polarization
+**Builds toward:** [[mathematics/wannier-functions|maximally-localized Wannier functions]] · [[physics/dynamical-matrix-asr|the dynamical matrix]] · [[physics/berry-phase-polarization|Berry phase / modern theory of polarization]]
 
 > [!cite] Key references
 > - **Bloch's theorem & band theory** — F. Bloch, *Z. Phys.* **52**, 555 (1929); Ashcroft & Mermin, *Solid State Physics* (Holt, 1976), Ch. 8.

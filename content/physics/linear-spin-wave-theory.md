@@ -103,5 +103,5 @@ and DFT+U get wrong. Feeding hybrid+SOC exchange tensors into this engine is the
 **See also:** [[physics/index|Physics index]] · [[physics/exchange-tensors-from-dft|exchange tensors from broken-symmetry DFT]]
 
 > [!cite] Key references
-> Toth & Lake, *J. Phys.: Condens. Matter* **27**, 166002 (2015) — SpinW.
-> Colpa, *Physica A* **93**, 327 (1978) — paraunitary diagonalization.
+> - Toth & Lake, *J. Phys.: Condens. Matter* **27**, 166002 (2015) — SpinW.
+> - Colpa, *Physica A* **93**, 327 (1978) — paraunitary diagonalization.

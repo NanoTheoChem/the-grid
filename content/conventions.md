@@ -56,6 +56,7 @@ date: 2026-01-20                   # ISO; defaultDateType is "modified" in the c
   > [!abstract] Prerequisites
   > [[mathematics/bogoliubov-de-gennes|BdG diagonalization]] · [[physics/dzyaloshinskii-moriya|DMI]]
   ```
+- **Citations.** A bibliography goes in a `> [!cite]` callout written as a `> -` list — bare `>` lines collapse onto one line under CommonMark; inline `(Author, J. vol, page (year))` is reserved for the primary source of a single result.
 
 ## Math — different from the main site
 

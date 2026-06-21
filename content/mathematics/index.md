@@ -7,6 +7,10 @@ tags:
 The backbone the physics leans on. Thin by design — these exist so the physics notes can point
 *here* instead of re-deriving. [[atlas|The Atlas]] places them in the ladder.
 
+## Band theory
+- [[mathematics/tight-binding-bloch|Tight-binding & Bloch's theorem]] `L0` 🌳 — cell-periodic $u_{n\mathbf k}$, the LCAO secular equation $H(\mathbf k)c = E\,S(\mathbf k)c$, and the dynamical-matrix analogy
+- [[mathematics/wannier-functions|Maximally-localized Wannier functions]] `L2` 🌳 — $U(\mathbf k)$ gauge freedom, the spread functional $\Omega = \Omega_I + \tilde\Omega$, disentanglement, Wannier interpolation
+
 ## Symmetry
 - [[mathematics/crystal-symmetry-groups|Crystal symmetry & space groups]] `L0` 🌱 — little group of $\mathbf k$, irreps, symmetry-adapted modes
 

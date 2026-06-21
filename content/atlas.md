@@ -20,13 +20,19 @@ use · `L3` open frontier. Defined in [[conventions]].
 ## Physics — [[physics/index|index]]
 
 **L1 — core**
-- 🌱 [[physics/dynamical-matrix-asr|Dynamical matrix & the acoustic sum rule]] — $D_{\alpha\beta}(\mathbf q)$, the eigenproblem for $\omega^2$, and where translational invariance lives
+- 🌱 [[physics/dynamical-matrix-asr|Dynamical matrix & the acoustic sum rule]] — $D_{\alpha\beta}(\mathbf q)$, the eigenproblem for $\omega^2$, and where translational invariance lives  ← [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 - 🌱 [[physics/dzyaloshinskii-moriya|Dzyaloshinskii–Moriya & exchange anisotropy]] — the antisymmetric part of $\mathbf J_{ij}$, canting, spiral/skyrmion stabilization
 - 🌱 [[physics/mermin-wagner|Mermin–Wagner]] — why 2D magnetism needs a gap, and how anisotropy supplies it
 
 **L2 — advanced**
 - 🌳 [[physics/linear-spin-wave-theory|Linear spin-wave theory]] — Holstein–Primakoff → BdG → Colpa  ← [[physics/dzyaloshinskii-moriya|DMI]], [[mathematics/bogoliubov-de-gennes|BdG algebra]], [[physics/mermin-wagner|Mermin–Wagner]]
 - 🌱 [[physics/exchange-tensors-from-dft|Exchange tensors from broken-symmetry DFT]] — the front end that feeds LSWT  ← [[methods/dft-plus-u|+U]], [[methods/hybrid-functionals|hybrids]], [[mathematics/greens-functions|LKAG/Green's functions]]
+- 🌳 [[physics/berry-phase-polarization|Berry phase & the modern theory of polarization]] — polarization as a Berry phase mod the quantum $e\mathbf R/\Omega$; $Z^*$ from the polarization side; gateway to topology  ← [[mathematics/tight-binding-bloch|tight-binding & Bloch]], [[mathematics/wannier-functions|Wannier functions]]
+- 🌳 [[physics/anharmonic-phonons-sscha|Anharmonic phonons — QHA, SCHA & the SSCHA]] — QHA vs SSCHA; the free-energy Hessian (not $\boldsymbol\Phi$); finite-$T$ soft-mode stabilization  ← [[physics/dynamical-matrix-asr|dynamical matrix]], [[methods/imaginary-modes|imaginary modes]]
+- 🌳 [[physics/electron-phonon-coupling|Electron–phonon coupling]] — $g_{mn\nu}(\mathbf k,\mathbf q)$, $\alpha^2F$ & $\lambda$, Allen–Heine–Cardona, Fröhlich + Wannier/EPW  ← [[physics/dynamical-matrix-asr|dynamical matrix]], [[methods/dfpt-linear-response|DFPT]], [[mathematics/wannier-functions|Wannier functions]]
+
+**L3 — frontier**
+- 🌿 [[physics/chiral-phonons-te|Chiral phonons in tellurium]] — phonon angular momentum & PAM selection rules; chiral space groups $P3_121$/$P3_221$  ← [[physics/dynamical-matrix-asr|dynamical matrix]], [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
 ## Methods — [[methods/index|index]]
 
@@ -34,19 +40,29 @@ use · `L3` open frontier. Defined in [[conventions]].
 - 🌱 [[methods/dft-plus-u|DFT+U]] — Dudarev vs. Liechtenstein, double counting, choosing $U$
 - 🌱 [[methods/hybrid-functionals|Hybrid functionals]] — PBE0 / HSE06, exact-exchange admixture, cost in LCAO vs. PW
 - 🌱 [[methods/phonons-finite-displacement|Phonons by finite displacement]] — phonopy + CRYSTAL23, symmetry-reduced displacements, ASR/`FC_SYMMETRY`  ← [[physics/dynamical-matrix-asr|dynamical matrix]]
+- 🌳 [[methods/self-interaction-error|Self-interaction & delocalization error]] — one- vs many-electron SIE; the convexity / flat-plane condition that +U, hybrids, DC-DFT all chase
+- 🌳 [[methods/beyond-dft-ladder|The beyond-DFT ladder]] — which error each rung fixes; honest on +U-as-SIE-patch and FLL vs AMF  ← [[methods/self-interaction-error|SIE]], [[methods/dft-plus-u|+U]], [[methods/hybrid-functionals|hybrids]], [[methods/density-driven-error|DC-DFT]]
 
 **L2 — advanced**
 - 🌱 [[methods/density-driven-error|Density-driven error (DC-DFT)]] — splitting functional from density error; HF densities; the forces/MLIP angle
 - 🌱 [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] — soft-mode double wells vs. under-convergence / basis incompleteness  ← [[methods/phonons-finite-displacement|finite displacement]]
+- 🌳 [[methods/dfpt-linear-response|DFPT & linear response]] — Sternheimer, the 2n+1 theorem, $Z^*$ + $\varepsilon_\infty$ as the LO–TO inputs  ← [[physics/dynamical-matrix-asr|dynamical matrix]]
+- 🌳 [[methods/machine-learned-potentials|Machine-learned interatomic potentials]] — MACE/NequIP vs GAP/ACE; force/stress training; the DC-DFT data caveat  ← [[methods/density-driven-error|DC-DFT]]
+- 🌿 [[methods/mlip-phonons|Phonons & anharmonicity from MLIPs]] — force constants from MLIPs, anharmonic sampling, density-driven poisoning of FCs  ← [[methods/machine-learned-potentials|MLIPs]], [[methods/phonons-finite-displacement|finite displacement]], [[methods/density-driven-error|DC-DFT]]
+- 🌳 [[methods/gw-quasiparticle|GW & quasiparticles]] — $\Sigma = iGW$, $G_0W_0$ vs QSGW, the derivative-discontinuity gap; DMFT as context  ← [[mathematics/greens-functions|Green's functions]]
 
 ## Mathematics — [[mathematics/index|index]]
 
 **L0 — foundations**
 - 🌱 [[mathematics/crystal-symmetry-groups|Crystal symmetry & space groups]] — little group of $\mathbf k$, irreps, symmetry-adapted modes
+- 🌳 [[mathematics/tight-binding-bloch|Tight-binding & Bloch's theorem]] — cell-periodic $u_{n\mathbf k}$, the LCAO secular equation $H(\mathbf k)c = E\,S(\mathbf k)c$, and the dynamical-matrix analogy
 
 **L1 — core**
 - 🌱 [[mathematics/bogoliubov-de-gennes|BdG & para-Hermitian diagonalization]] — the metric $g$, why naive diag fails, Colpa's route
 - 🌱 [[mathematics/greens-functions|Green's functions & LKAG]] — spectral function, self-energy, exchange from infinitesimal rotations
+
+**L2 — advanced**
+- 🌳 [[mathematics/wannier-functions|Maximally-localized Wannier functions]] — $U(\mathbf k)$ gauge, $\Omega = \Omega_I + \tilde\Omega$ (Marzari–Vanderbilt), disentanglement, Wannier interpolation  ← [[mathematics/tight-binding-bloch|tight-binding & Bloch]], [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
 ## Materials & systems — [[materials/index|index]]
 

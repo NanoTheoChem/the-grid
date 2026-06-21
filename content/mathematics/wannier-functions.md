@@ -119,7 +119,7 @@ analytically for polar materials.
 > [!abstract] Prerequisites
 > [[mathematics/tight-binding-bloch|tight-binding & Bloch's theorem]] · [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
-**Builds toward:** [[mathematics/greens-functions|Green's functions & LKAG]] · Berry phase / modern theory of polarization · electron–phonon-coupling interpolation
+**Builds toward:** [[mathematics/greens-functions|Green's functions & LKAG]] · [[physics/berry-phase-polarization|Berry phase / modern theory of polarization]] · [[physics/electron-phonon-coupling|electron–phonon-coupling interpolation]]
 
 > [!cite] Key references
 > - **Wannier functions & MLWF** — G. H. Wannier, *Phys. Rev.* **52**, 191 (1937); N. Marzari & D. Vanderbilt, *PRB* **56**, 12847 (1997); review: N. Marzari, A. A. Mostofi, J. R. Yates, I. Souza & D. Vanderbilt, *Rev. Mod. Phys.* **84**, 1419 (2012).
