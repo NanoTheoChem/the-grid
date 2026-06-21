@@ -7,7 +7,12 @@ tags:
 Practical DFT and beyond — the machinery behind the physics. What I run, why, and where it lies
 to you. Depth is in each `level/*` tag; [[atlas|The Atlas]] has the full ladder.
 
+## Foundations
+- [[methods/kohn-sham-dft|Kohn–Sham DFT]] `L0` 🌳 — HK theorems, the non-interacting mapping, $F=T_s+E_H+E_{xc}$; $E_{xc}$ small but decisive
+- [[methods/hartree-fock|Hartree–Fock theory]] `L1` 🌳 — single determinant, Fock operator, exact-exchange SIE cancellation, Koopmans, Roothaan–Hall
+
 ## Functionals & corrections
+- [[methods/xc-functionals-jacobs-ladder|XC functionals & Jacob's ladder]] `L1` 🌳 — LSDA/GGA/meta-GGA, exact constraints; the semilocal axis is orthogonal to the SIE axis
 - [[methods/dft-plus-u|DFT+U]] `L1` 🌱 — Hubbard correction, double counting, choosing $U$
 - [[methods/hybrid-functionals|Hybrid functionals]] `L1` 🌱 — PBE0 / HSE06, exact exchange, cost in LCAO vs. PW
 - [[methods/density-driven-error|Density-driven error (DC-DFT)]] `L2` 🌱 — separating functional error from density error
@@ -18,6 +23,7 @@ to you. Depth is in each `level/*` tag; [[atlas|The Atlas]] has the full ladder.
 - [[methods/gw-quasiparticle|GW & quasiparticles]] `L2` 🌳 — $\Sigma = iGW$, $G_0W_0$ vs QSGW, quasiparticle gaps & the derivative discontinuity
 
 ## Lattice dynamics workflows
+- [[methods/hellmann-feynman-forces|Hellmann–Feynman forces & the Pulay term]] `L1` 🌳 — forces as the PES gradient; electrostatic force theorem; the Pulay caveat for atom-centred bases
 - [[methods/phonons-finite-displacement|Phonons by finite displacement]] `L1` 🌱 — phonopy + CRYSTAL23, supercells, ASR
 - [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] `L2` 🌱 — the diagnostic flowchart
 - [[methods/dfpt-linear-response|DFPT & linear response]] `L2` 🌳 — Sternheimer, 2n+1, $Z^*$ & $\varepsilon_\infty$ for LO–TO; vs finite displacement

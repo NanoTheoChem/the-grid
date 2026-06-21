@@ -7,6 +7,9 @@ tags:
 Condensed-matter physics and many-body methods. Organized by sub-area below; the depth of
 each note is in its `level/*` tag, and [[atlas|The Atlas]] shows the whole ladder.
 
+## Foundations
+- [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]] `L0` 🌳 — the full molecular Hamiltonian, adiabatic separation by mass ratio, and the PES as the root of the phonon branch
+
 ## Magnetism & spin dynamics
 - [[physics/linear-spin-wave-theory|Linear spin-wave theory]] `L2` 🌳 — Holstein–Primakoff, the bosonic Hamiltonian, Colpa diagonalization
 - [[physics/dzyaloshinskii-moriya|Dzyaloshinskii–Moriya & exchange anisotropy]] `L1` 🌱 — the antisymmetric exchange tensor and the micromagnetic energy

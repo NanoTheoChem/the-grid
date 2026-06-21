@@ -87,7 +87,7 @@ self-energy / spectral-function machinery is developed in
 map by design.
 
 > [!abstract] Prerequisites
-> [[mathematics/greens-functions|Green's functions & LKAG]] · the RPA dielectric function · Kohn–Sham DFT as the GW starting point
+> [[mathematics/greens-functions|Green's functions & LKAG]] · [[methods/hartree-fock|Hartree–Fock]] · the RPA dielectric function · [[methods/kohn-sham-dft|Kohn–Sham DFT]] as the GW starting point
 
 **Builds toward:** [[methods/beyond-dft-ladder|the beyond-DFT ladder]] · [[physics/exchange-tensors-from-dft|exchange tensors from DFT]]
 

@@ -111,7 +111,7 @@ Skipping neutrality leaves a residual net charge that corrupts the $\mathbf q\to
 non-analytic term and shifts LO frequencies.
 
 > [!abstract] Prerequisites
-> Kohn–Sham DFT · Rayleigh–Schrödinger perturbation theory · [[physics/dynamical-matrix-asr|the dynamical matrix & ASR]]
+> [[methods/kohn-sham-dft|Kohn–Sham DFT]] · [[methods/hellmann-feynman-forces|Hellmann–Feynman forces]] · Rayleigh–Schrödinger perturbation theory · [[physics/dynamical-matrix-asr|the dynamical matrix & ASR]]
 
 **Builds toward:** [[methods/phonons-finite-displacement|finite-displacement phonons]] (sibling) · [[physics/electron-phonon-coupling|electron–phonon coupling]]
 

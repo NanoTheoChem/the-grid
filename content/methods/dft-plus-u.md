@@ -23,6 +23,6 @@ can spuriously break symmetry. First-principles $U$ (linear response / cRPA) is 
 when the empirical value matters to the physics.
 
 > [!abstract] Prerequisites
-> Kohn–Sham DFT · self-interaction error
+> [[methods/kohn-sham-dft|Kohn–Sham DFT]] · self-interaction error
 
 **Builds toward:** [[physics/exchange-tensors-from-dft|exchange tensors from DFT]] · [[materials/cri3-crsbr-magnets|CrI₃/CrSBr]] · [[methods/density-driven-error|DC-DFT]]

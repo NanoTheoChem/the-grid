@@ -23,6 +23,6 @@ exchange is comparatively cheap, so hybrids are routine; in plane-wave codes the
 dominate and HSE's screening is what makes it tractable.
 
 > [!abstract] Prerequisites
-> Exchange–correlation functionals · Hartree–Fock exchange
+> Exchange–correlation functionals · [[methods/hartree-fock|Hartree–Fock exchange]]
 
 **Builds toward:** [[physics/exchange-tensors-from-dft|exchange tensors from DFT]] · [[materials/flat-band-kekule|flat-band SIE]] · [[methods/density-driven-error|DC-DFT]]

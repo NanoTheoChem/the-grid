@@ -27,6 +27,6 @@ polar systems, and a mesh-convergence check on the DOS/free energy. If a soft mo
 that, it's plausibly real — go to [[methods/imaginary-modes|imaginary modes]].
 
 > [!abstract] Prerequisites
-> [[physics/dynamical-matrix-asr|dynamical matrix & ASR]] · [[mathematics/crystal-symmetry-groups|crystal symmetry]]
+> [[physics/dynamical-matrix-asr|dynamical matrix & ASR]] · [[methods/hellmann-feynman-forces|Hellmann–Feynman forces]] · [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
 **Builds toward:** [[methods/imaginary-modes|imaginary modes]] · [[materials/snse2-wse2-heterostructure|SnSe₂/WSe₂]]

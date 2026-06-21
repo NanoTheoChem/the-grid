@@ -19,6 +19,9 @@ use · `L3` open frontier. Defined in [[conventions]].
 
 ## Physics — [[physics/index|index]]
 
+**L0 — foundations**
+- 🌳 [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]] — $H = T_n+T_e+V_{ne}+V_{ee}+V_{nn}$, adiabatic separation in $\kappa=(m_e/M)^{1/4}$, the PES $E(\mathbf R)=E_\text{elec}+V_{nn}$ whose mass-weighted Hessian is the dynamical matrix; BO breakdown at conical intersections  ← prereqs foundational (many-electron Schrödinger eq. · Rayleigh–Ritz), written as prose
+
 **L1 — core**
 - 🌱 [[physics/dynamical-matrix-asr|Dynamical matrix & the acoustic sum rule]] — $D_{\alpha\beta}(\mathbf q)$, the eigenproblem for $\omega^2$, and where translational invariance lives  ← [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 - 🌱 [[physics/dzyaloshinskii-moriya|Dzyaloshinskii–Moriya & exchange anisotropy]] — the antisymmetric part of $\mathbf J_{ij}$, canting, spiral/skyrmion stabilization
@@ -36,10 +39,16 @@ use · `L3` open frontier. Defined in [[conventions]].
 
 ## Methods — [[methods/index|index]]
 
+**L0 — foundations**
+- 🌳 [[methods/kohn-sham-dft|Kohn–Sham DFT]] — Hohenberg–Kohn theorems, the non-interacting KS mapping, $F=T_s+E_H+E_{xc}$ defining $E_{xc}$; small-but-decisive xc energy  ← [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]], [[mathematics/second-quantization|second quantization]]
+
 **L1 — core**
+- 🌳 [[methods/hartree-fock|Hartree–Fock theory]] — best single determinant; $\hat J/\hat K$, exact cancellation of the Hartree self-interaction; Koopmans; Roothaan–Hall  ← [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]], [[mathematics/second-quantization|second quantization]]
+- 🌳 [[methods/xc-functionals-jacobs-ladder|XC functionals & Jacob's ladder]] — LSDA→GGA→meta-GGA (PBE, SCAN) anchored by exact constraints; semilocal-accuracy axis orthogonal to the SIE axis  ← [[methods/kohn-sham-dft|Kohn–Sham DFT]], [[methods/self-interaction-error|self-interaction error]]
 - 🌱 [[methods/dft-plus-u|DFT+U]] — Dudarev vs. Liechtenstein, double counting, choosing $U$
 - 🌱 [[methods/hybrid-functionals|Hybrid functionals]] — PBE0 / HSE06, exact-exchange admixture, cost in LCAO vs. PW
 - 🌱 [[methods/phonons-finite-displacement|Phonons by finite displacement]] — phonopy + CRYSTAL23, symmetry-reduced displacements, ASR/`FC_SYMMETRY`  ← [[physics/dynamical-matrix-asr|dynamical matrix]]
+- 🌳 [[methods/hellmann-feynman-forces|Hellmann–Feynman forces & the Pulay term]] — forces as the BO-PES gradient; electrostatic force theorem; Pulay term for atom-centred bases corrupts phonons  ← [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]]
 - 🌳 [[methods/self-interaction-error|Self-interaction & delocalization error]] — one- vs many-electron SIE; the convexity / flat-plane condition that +U, hybrids, DC-DFT all chase
 - 🌳 [[methods/beyond-dft-ladder|The beyond-DFT ladder]] — which error each rung fixes; honest on +U-as-SIE-patch and FLL vs AMF  ← [[methods/self-interaction-error|SIE]], [[methods/dft-plus-u|+U]], [[methods/hybrid-functionals|hybrids]], [[methods/density-driven-error|DC-DFT]]
 
@@ -54,6 +63,7 @@ use · `L3` open frontier. Defined in [[conventions]].
 ## Mathematics — [[mathematics/index|index]]
 
 **L0 — foundations**
+- 🌳 [[mathematics/second-quantization|Second quantization]] — Fock space & occupation numbers; fermionic CAR vs bosonic CCR; field operators; one-/two-body operators; normal ordering & Wick's theorem
 - 🌱 [[mathematics/crystal-symmetry-groups|Crystal symmetry & space groups]] — little group of $\mathbf k$, irreps, symmetry-adapted modes
 - 🌳 [[mathematics/tight-binding-bloch|Tight-binding & Bloch's theorem]] — cell-periodic $u_{n\mathbf k}$, the LCAO secular equation $H(\mathbf k)c = E\,S(\mathbf k)c$, and the dynamical-matrix analogy
 
@@ -66,9 +76,13 @@ use · `L3` open frontier. Defined in [[conventions]].
 
 ## Materials & systems — [[materials/index|index]]
 
+**L1 — core**
+- 🌳 [[materials/perovskite-structure|Perovskite structure (ABX₃)]] — corner-sharing $BX_6$ aristotype; Goldschmidt $t$ & octahedral $\mu$; Glazer tilts; cubic→tetragonal→orthorhombic soft-mode transitions  ← [[mathematics/crystal-symmetry-groups|crystal symmetry]]
+
 **L2 — advanced**
 - 🌱 [[materials/snse2-wse2-heterostructure|SnSe₂/WSe₂ heterostructure]] — the phonon campaign, and the W-basis cautionary tale
 - 🌱 [[materials/cri3-crsbr-magnets|CrI₃ and CrSBr]] — 2D FM vs. A-type AFM; a documented DFT-failure target
+- 🌿 [[materials/perovskite-variants|Perovskite variants — double & antiperovskites]] — $A_2BB'X_6$ rock-salt B-site order ($Fm\bar3m$) & $X_3BA$ site inversion; Sr₂FeMoO₆, Mn₃GaN, Li₃OCl  ← [[materials/perovskite-structure|perovskite structure]], [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
 **L3 — frontier**
 - 🌱 [[materials/flat-band-kekule|Flat-band & Kekulé models]] — α–T₃, flat-band self-interaction error as *the* systematic

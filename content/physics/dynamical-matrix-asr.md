@@ -26,6 +26,6 @@ equivalently, the [[physics/berry-phase-polarization|Berry-phase modern theory o
 Skipping it gives a spurious degeneracy at $\Gamma$.
 
 > [!abstract] Prerequisites
-> Harmonic approximation · [[mathematics/crystal-symmetry-groups|crystal symmetry]]
+> [[physics/born-oppenheimer-pes|Born–Oppenheimer PES]] · Harmonic approximation · [[mathematics/crystal-symmetry-groups|crystal symmetry]]
 
 **Builds toward:** [[methods/phonons-finite-displacement|phonons by finite displacement]] · [[methods/imaginary-modes|imaginary modes]]

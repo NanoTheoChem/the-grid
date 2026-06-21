@@ -99,7 +99,7 @@ density-corrected (e.g. HF-DFT) reference where density sensitivity is diagnosed
 learned force constants, the subject of [[methods/mlip-phonons|MLIP phonons]].
 
 > [!abstract] Prerequisites
-> The Born–Oppenheimer potential-energy surface · DFT as the reference labelling method · [[methods/density-driven-error|density-driven error (DC-DFT)]]
+> The Born–Oppenheimer potential-energy surface · [[methods/hellmann-feynman-forces|Hellmann–Feynman forces]] · DFT as the reference labelling method · [[methods/density-driven-error|density-driven error (DC-DFT)]]
 
 **Builds toward:** [[methods/mlip-phonons|force constants & anharmonic sampling from MLIPs]]
 

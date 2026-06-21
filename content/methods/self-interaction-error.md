@@ -89,7 +89,7 @@ Every correction downstream is a piecewise-linearity (or flat-plane) restoration
   [[methods/density-driven-error|density-driven error (DC-DFT)]]).
 
 > [!abstract] Prerequisites
-> Kohn–Sham DFT · exchange–correlation functionals · the fractional-particle / ensemble extension
+> [[methods/kohn-sham-dft|Kohn–Sham DFT]] · [[methods/hartree-fock|Hartree–Fock]] · exchange–correlation functionals · the fractional-particle / ensemble extension
 
 **Builds toward:** [[methods/dft-plus-u|DFT+U]] · [[methods/hybrid-functionals|hybrid functionals]] · [[methods/beyond-dft-ladder|the beyond-DFT ladder]] · [[materials/flat-band-kekule|flat-band SIE]]
 
