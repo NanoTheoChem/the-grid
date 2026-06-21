@@ -17,11 +17,11 @@ each note is in its `level/*` tag, and [[atlas|The Atlas]] shows the whole ladde
 - [[physics/mermin-wagner|Mermin–Wagner]] `L1` 🌱 — continuous symmetry, $d\le 2$, and the role of anisotropy
 
 ## Lattice dynamics
-- [[physics/dynamical-matrix-asr|The dynamical matrix & the acoustic sum rule]] `L1` 🌱 — $D_{\alpha\beta}(\mathbf q)$, LO–TO splitting, ASR
+- [[physics/dynamical-matrix-asr|The dynamical matrix & the acoustic sum rule]] `L1` 🌳 — $D_{\alpha\beta}^{\kappa\kappa'}(\mathbf q)$, the $\omega^2$ eigenproblem, the translational ASR, the LO–TO non-analytic term
 - [[physics/anharmonic-phonons-sscha|Anharmonic phonons — QHA, SCHA & the SSCHA]] `L2` 🌳 — cubic/quartic FCs, QHA vs SSCHA renormalization, the free-energy Hessian, finite-$T$ soft-mode stabilization
 - [[physics/electron-phonon-coupling|Electron–phonon coupling]] `L2` 🌳 — $g_{mn\nu}(\mathbf k,\mathbf q)$, $\alpha^2F$ & $\lambda$, Allen–Heine–Cardona gap renormalization, phonon-limited mobility, Fröhlich + Wannier/EPW
 - [[physics/chiral-phonons-te|Chiral phonons in tellurium]] `L3` 🌿 — phonon angular momentum, pseudo-angular-momentum selection rules, chiral space groups $P3_121$/$P3_221$
-- [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] `L2` 🌱 — *(filed under methods; it's a workflow diagnostic)*
+- [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] `L2` 🌳 — *(filed under methods; it's a workflow diagnostic)*
 
 ## Berry phase & topology
 - [[physics/berry-phase-polarization|Berry phase & the modern theory of polarization]] `L2` 🌳 — Berry connection/curvature, KS–Vanderbilt polarization, the polarization quantum, $Z^*$ as a Berry-phase derivative, gateway to the Chern number

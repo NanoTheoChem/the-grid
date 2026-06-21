@@ -24,8 +24,8 @@ to you. Depth is in each `level/*` tag; [[atlas|The Atlas]] has the full ladder.
 
 ## Lattice dynamics workflows
 - [[methods/hellmann-feynman-forces|Hellmann–Feynman forces & the Pulay term]] `L1` 🌳 — forces as the PES gradient; electrostatic force theorem; the Pulay caveat for atom-centred bases
-- [[methods/phonons-finite-displacement|Phonons by finite displacement]] `L1` 🌱 — phonopy + CRYSTAL23, supercells, ASR
-- [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] `L2` 🌱 — the diagnostic flowchart
+- [[methods/phonons-finite-displacement|Phonons by finite displacement]] `L1` 🌳 — phonopy + CRYSTAL23 supercell route, symmetry-reduced displacements, the supercell-vs-range tradeoff, ASR/`FC_SYMMETRY`; vs DFPT
+- [[methods/imaginary-modes|Imaginary modes: artifact vs. instability]] `L2` 🌳 — artifact vs. true instability: ASR/basis artifacts, plus the Born–Huang rotational & Huang vanishing-stress conditions for the 2D flexural (ZA) branch
 - [[methods/dfpt-linear-response|DFPT & linear response]] `L2` 🌳 — Sternheimer, 2n+1, $Z^*$ & $\varepsilon_\infty$ for LO–TO; vs finite displacement
 
 ## Machine-learned potentials
