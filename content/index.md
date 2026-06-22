@@ -1,5 +1,5 @@
 ---
-title: Physics Garden
+title: THE GRID
 ---
 
 > [!note] What this is
