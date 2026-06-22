@@ -13,8 +13,8 @@ to you. Depth is in each `level/*` tag; [[atlas|The Atlas]] has the full ladder.
 
 ## Functionals & corrections
 - [[methods/xc-functionals-jacobs-ladder|XC functionals & Jacob's ladder]] `L1` 🌳 — LSDA/GGA/meta-GGA, exact constraints; the semilocal axis is orthogonal to the SIE axis
-- [[methods/dft-plus-u|DFT+U]] `L1` 🌱 — Hubbard correction, double counting, choosing $U$
-- [[methods/hybrid-functionals|Hybrid functionals]] `L1` 🌱 — PBE0 / HSE06, exact exchange, cost in LCAO vs. PW
+- [[methods/dft-plus-u|DFT+U]] `L1` 🌳 — Dudarev $U_{\mathrm{eff}}$ vs. Liechtenstein $U,J$; occupation matrix & projector ambiguity; FLL vs. AMF double counting; linear-response / cRPA $U$
+- [[methods/hybrid-functionals|Hybrid functionals]] `L1` 🌳 — adiabatic connection; PBE0 ($\tfrac14$ EXX) vs. HSE range separation ($\omega$); gaps as partial SIE cancellation; Fock-exchange / $k$-mesh cost
 - [[methods/density-driven-error|Density-driven error (DC-DFT)]] `L2` 🌱 — separating functional error from density error
 
 ## Beyond-DFT & correlation

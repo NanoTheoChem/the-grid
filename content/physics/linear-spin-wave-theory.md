@@ -11,7 +11,7 @@ date: 2026-01-20
 ---
 
 > [!abstract] Prerequisites
-> [[mathematics/bogoliubov-de-gennes|BdG & para-Hermitian diagonalization]] · [[physics/dzyaloshinskii-moriya|DMI & exchange anisotropy]] · [[physics/mermin-wagner|Mermin–Wagner]]
+> [[mathematics/bogoliubov-de-gennes|BdG & para-Hermitian diagonalization]] · [[physics/dzyaloshinskii-moriya|DMI & exchange anisotropy]]
 
 How to get from a classical magnetic ground state and a set of exchange tensors to a
 **magnon dispersion** $\omega_\nu(\mathbf{k})$, at the harmonic (linear) level. This is the
